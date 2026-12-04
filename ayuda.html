@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIDE AYUDA</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="barra">
+        <button class="menu">☰</button>
+        <a href="/">⌂</a>
+        <a href="/informacion">Información</a>
+        <a href="/prevencion">Prevención</a>
+        <a href="/ayuda">Ayuda</a>
+    </nav>
+    <section class="titulos">
+        <h1>¡¡¡PUEDES PEDIR AYUDA A LOS SIGUIENTES NUMEROS E INSTITUCIONES!!!</h1>
+    </section>
+    <section class="recuadro1">
+        Libramiento Villa Victoria–El Oro, Villa Victoria. <br>
+        Como es un centro de rehabilitación, conviene verificar directamente sus servicios, requisitos y acreditación antes de publicarlo como opción de tratamiento. <br>
+        Una línea que puedes poner en las tres secciones <br>
+        <a href= "https://maps.app.goo.gl/G2L4VYD4xHW5L8yh7?g_st=iw" target="_blank" rel="noopener noreferrer">
+            <img src="{{ url_for('static', filename='imagenes/imgins1.jpeg') }}" alt="Ver ubicación en Google Maps">
+        </a>
+        <p>TOCA LA IMAGEN PARA VER LA UBICACION!!</p>
+    </section>
+    <section class="recuadro1">
+        Cuadrilla de Dolores, Valle de Bravo. <br>
+        IMSS CENTRO DE REHABILITACIÓN <br>
+        726 688 2408 <br>
+        <a href="https://maps.app.goo.gl/yyGukYBuHW7Wo4vV8?g_st=ipc" target="_blank" rel="noopener noreferrer">
+            <img src="{{ url_for('static', filename='imagenes/imgins2.jpeg') }}" alt="Ver ubicación en Google Maps">
+        </a>
+        <p>TOCA LA IMAGEN PARA VER LA UBICACION!!</p>
+    </section>
+    <section class="recuadro1">
+        Centro Comunitario de Salud Mental y Adicciones Valle de Bravo <br>
+        722 502 8218 <br>
+        <a href="https://maps.app.goo.gl/QjvzGx3MSfFKhsaZ9?g_st=iw" target="_blank" rel="noopener noreferrer">
+            <img src="{{ url_for('static', filename='imagenes/imgins3.jpeg') }}" alt="Ver ubicación en Google Maps">
+        </a>
+        <p>TOCA LA IMAGEN PARA VER LA UBICACION!!</p>
+    </section>
+    <section class="recuadro1">
+        <p>
+            📍 Toluca <br>
+            IMSS Bienestar - Centro Comunitario de Salud Mental y Adicciones (CECOSAMA) Toluca San Mateo <br>
+            722 926 1048
+        </p>
+        <a href="https://maps.app.goo.gl/SSGBs4erAuAqmD9g8?g_st=iw" target="_blank" rel="noopener noreferrer">
+            <img src="{{ url_for('static', filename='imagenes/imgins4.jpeg') }}" alt="Ver ubicación en Google Maps">
+        </a>
+        <p>TOCA LA IMAGEN PARA VER LA UBICACION!!</p>
+    </section>
+    <section class="recuadro1">
+        <p>
+            Toluca<br>
+            IMSS Bienestar - Centro Comunitario de Salud Mental
+            y Adicciones (CECOSAMA)<br>
+            722 926 1048
+        </p>
+        <a href="https://maps.app.goo.gl/eEDJCmMYsDgpMxe57?g_st=iw" target="_blank" rel="noopener noreferrer">
+            <img src="{{ url_for('static', filename='imagenes/imgins5.jpeg') }}" alt="Ver ubicación en Google Maps">
+        </a>
+        <p>TOCA LA IMAGEN PARA VER LA UBICACION!!</p>
+    </section>
+    <section class="recuadro1">
+        Línea de la Vida: 800 911 2000 <br>
+        Es la línea nacional de orientación sobre consumo de sustancias y salud mental. <br>
+    </section>
+    <section class="titulos">
+        <h1>Tenemos un mensaje importante para ti¡¡¡</h1>
+    </section>
+    <section class="botones"></section>
+    <nav>
+        <button onclick="location.href='/mensaje'">
+            TOCA AQUI!!
+        </button>
+    </nav>
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/prevencion'">Prevención</button>
+        <button onclick="location.href='/ayuda'">Ayuda</button>
+    </nav>
+    <section class="recuadro">
+        <h1>Registro de alumnos</h1>
+        <form action="/registrar" method="POST">
+            <label>Numero de control:</label>
+            <input type="text" name="Id" required>
+            <br><br>
+            <label>Nombre:</label>
+            <input type="text" name="nombre" required>
+            <br><br>
+            <label>Edad:</label>
+            <input type="number" name="edad" required>
+            <br><br>
+            <label>Correo:</label>
+            <input type="email" name="correo" required>
+            <br><br>
+            <label>Grupo:</label>
+            <input type="text" name="grupo" required>
+            <br><br>
+            <button type="submit">Registrar alumno</button>
+        </form>
+    </section>
+    <footer>
+        <p>&COPY; 2026 Elige tu camino.</p>
+    </footer>
+</body>
+</html>

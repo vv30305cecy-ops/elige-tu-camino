@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MENSAJE</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<nav class="barra">
+    <button class="menu">☰</button>
+    <a href="/">⌂</a>
+    <a href="/informacion">Información</a>
+    <a href="/prevencion">Prevención</a>
+    <a href="/ayuda">Ayuda</a>
+</nav>
+<main class="pagina-mensaje">
+    <section class="titulos mensaje-bonito">
+        <h1>
+            “No dejes que una decisión de hoy defina tu mañana.
+            Cuida tu mente, tu cuerpo y tus sueños. Siempre hay
+            otras maneras de enfrentar lo difícil, buscar apoyo
+            y seguir adelante. Elige aquello que te acerque a la
+            vida que quieres.”
+        </h1>
+    </section>
+    <section class="img04">
+        <img src="{{ url_for('static', filename='imagenes/mensaje.jpeg') }}"
+             alt="Imagen referente al mensaje">
+    </section>
+    <section class="botones botones-mensaje">
+        <button onclick="location.href='/'">
+            Inicio
+        </button>
+    </section>
+</main>
+</body>
+</html>

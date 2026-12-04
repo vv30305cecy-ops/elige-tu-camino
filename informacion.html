@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFORMACION</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    
+    <nav class="barra">
+    <button class="menu">☰</button>
+    <a href= "/" >⌂</a>
+    <a href="/informacion">Información</a>
+    <a href="/prevencion">Prevención</a>
+    <a href="/ayuda">Ayuda</a>
+</nav>
+
+    <section class="titulos">
+    <h1> ¡CONOCE MAS SOBRE LA PREVENCION DEL CONSUMO DE DROGAS!</h1>
+    </section>
+    
+    <section class="imagenes1">
+
+        <img     id="imagen1"     src="{{ url_for('static', filename='imagenes/img-05-in.jpeg') }}"    width="300"     alt="Imagen" >
+    <br><br>
+    <section class="botones">
+    <button onclick="cambiarImagen1()">
+        TIPOS
+    </button>
+    </section>
+
+    <script>
+    function cambiarImagen1() {
+
+        document.getElementById("imagen1").src ="{{ url_for('static', filename='imagenes/img-08-in.jpeg') }}";
+    }
+    </script>
+</section>
+
+    <section class="recuadro">
+    <h2>¿Que son las drogas?</h2>
+<p>
+Las drogas son sustancias que pueden afectar el funcionamiento del cerebro y cambiar la forma en que piensas, sientes y actúas. Algunas se utilizan para tratar enfermedades, pero otras pueden ser perjudiciales cuando se consumen sin control.
+Su consumo puede provocar dependencia, problemas de salud y cambios en la vida diaria, afectando los estudios, las relaciones y el bienestar emocional.
+Conocer sus riesgos te ayuda a tomar mejores decisiones. Infórmate, cuídate y no tengas miedo de pedir ayuda.</p>
+</section>
+
+<section class="imagenes1">
+     <img     id="miImagen"     src="{{ url_for('static', filename='imagenes/img-06-in.jpeg') }}"    width="300"     alt="Imagen" >
+    <br><br>
+    <section class="botones">
+    <button onclick="cambiarImagen2()">
+        EFECTOS
+    </button>
+    </section>
+
+    <script>
+    function cambiarImagen2() {
+
+        document.getElementById("miImagen").src ="{{ url_for('static', filename='imagenes/img-07-in.jpeg') }}";
+    }
+    </script>
+</section>
+
+<section class="recuadro">
+    <h2>Tipos de drogas</h2>
+    <p>Las drogas pueden clasificarse según los efectos que producen en el cerebro y el sistema nervioso: <br>
+Cada sustancia tiene diferentes riesgos y efectos. Conocerlos es parte de la prevención. <br>
+Estimulantes: aumentan la actividad del cerebro y pueden provocar mayor energía y alerta. Ejemplos: cocaína y anfetaminas. <br>
+Depresoras: disminuyen la actividad del sistema nervioso y pueden causar relajación, sueño y pérdida de coordinación. Ejemplos: alcohol y algunos sedantes.<br>
+Alucinógenas: pueden alterar la percepción, los sentidos y la manera de interpretar la realidad. Ejemplos: LSD y algunos hongos.<br>
+Cannabinoides: pueden modificar el estado de ánimo, la percepción y la coordinación. Ejemplo: cannabis.</p>
+</section>
+
+<section class="imagenes1">
+    <img     id="imagen"     src="{{ url_for('static', filename='imagenes/img-04-in.jpeg') }}"    width="300"     alt="Imagen" >
+    <br><br>
+    <section class="botones">
+    <button onclick="cambiarImagen3()">
+        CONSECUENCIAS
+    </button>
+    </section>
+
+    <script>
+    function cambiarImagen3() {
+
+        document.getElementById("imagen").src ="{{ url_for('static', filename='imagenes/img-09-in.jpeg') }}";
+    }
+    </script>
+</section>
+
+
+<section class="recuadro">
+<h2> Consecuencias del consumo de drogas:</h2>
+
+<section class="fisicas">
+<p> Consecuencias físicas: <br> 
+</section>
+    El consumo de drogas puede afectar diferentes partes del cuerpo y provocar problemas como: <br>
+    Problemas del corazón y cambios en la presión arterial. <br>
+    Alteraciones en el cerebro, la memoria y la coordinación. <br>
+    Dificultades respiratorias y daño pulmonar. <br>
+    Náuseas, mareos y pérdida de apetito. <br>
+    Cambios en el sueño y falta de energía. <br>
+    Con un consumo excesivo, algunas sustancias pueden causar intoxicaciones graves o incluso la muerte. <br>
+    Cuidar tu cuerpo también significa conocer los riesgos y prevenir el consumo</p> 
+    
+    <section class="emocionales">
+<p > Consecuencias emocionales: <br> 
+    </section>
+El consumo de drogas también puede afectar cómo una persona piensa, siente y se relaciona con los demás. Algunas consecuencias pueden ser: <br>
+Ansiedad, miedo o preocupación constante. <br>
+Tristeza y cambios de ánimo. <br>
+Irritabilidad o enojo frecuente. <br>
+Dificultad para concentrarse y tomar decisiones. <br>
+Baja autoestima o pérdida de interés en actividades que antes disfrutaba. <br>
+Dependencia, haciendo que sea difícil dejar de consumir. <br>
+Cuidar tu salud emocional es tan importante como cuidar tu cuerpo. Pedir ayuda es una señal de fortaleza.</p>
+</section>
+
+<nav>
+    <button onclick="location.href='/'">Inicio</button>
+    <button onclick="location.href='/prevencion'">Prevención</button>
+    <button onclick="location.href='/ayuda'">Ayuda</button>
+</nav>
+
+<footer>
+    <p>&COPY; Elige tu camino 2026.</p> 
+ </footer>
+ 
+</body>
+</html>

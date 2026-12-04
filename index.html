@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PREVENCIÓN DE LAS DROGAS</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+<section class="titulos">
+    <h1>¡¡¡ELIGE TU CAMINO!!!</h1>
+</section>
+
+<!-- BOTÓN DE BIENVENIDA -->
+<section class="b">
+    <button onclick="saludar()">¡¡¡Tenemos un mensaje para ti!!!</button>
+</section>
+
+<!-- MENSAJE DE BIENVENIDA -->
+<script>
+    function saludar() {
+        alert("¡Bienvenid@!, Informate, crea conciencia y aprende sobre la prevención de las drogas. Recuerda que cuidar tu salud hoy es contruir un mejor futuro. ¡¡¡Tu decides tu camino!!!");
+    }
+</script>
+
+<h2 class="frase">
+    “Tu futuro está en tus manos: elige cuidarte, elige prevenir, elige vivir.”
+</h2>
+
+<!-- MENÚ DE NAVEGACIÓN -->
+<nav>
+    <button onclick="location.href='/informacion'">Información</button>
+    <button onclick="location.href='/prevencion'">Prevención</button>
+    <button onclick="location.href='/ayuda'">Ayuda</button>
+</nav>
+
+<!-- GALERÍA DE IMÁGENES -->
+<section class="galeria-imagenes">
+
+    <div class="tarjeta-img" onclick="mostrarInfo('ambientes')">
+        <img src="{{ url_for('static', filename='imagenes/img-01-in.jpeg') }}"
+             alt="Ambientes saludables">
+        <p>Ambientes Saludables</p>
+    </div>
+
+    <div class="tarjeta-img" onclick="mostrarInfo('efectos')">
+        <img src="{{ url_for('static', filename='imagenes/img-02-in.jpeg') }}"
+             alt="Efectos de las drogas">
+        <p>Conoce los Efectos</p>
+    </div>
+
+    <div class="tarjeta-img" onclick="mostrarInfo('concientizacion')">
+        <img src="{{ url_for('static', filename='imagenes/img-03-in.jpeg') }}"
+             alt="Concientización">
+        <p>Concientización</p>
+    </div>
+
+    <div class="tarjeta-img" onclick="mostrarInfo('prevencion')">
+        <img src="{{ url_for('static', filename='imagenes/img-04-in.jpeg') }}"
+             alt="Estrategias de prevención">
+        <p>Estrategias de Cuidado</p>
+    </div>
+
+</section>
+
+<!-- CUADRO DE INFORMACIÓN -->
+<div id="cuadro-info" class="cuadro-info">
+
+    <div class="contenido-info">
+
+        <button class="cerrar" onclick="cerrarCuadro()" aria-label="Cerrar cuadro">
+            &times;
+        </button>
+
+        <h2 id="titulo-info">Título</h2>
+
+        <p id="texto-info">Aquí aparecerá la información.</p>
+
+        <button class="boton-cerrar" onclick="cerrarCuadro()">
+            Cerrar
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- CONTADOR DE VISITAS -->
+
+    <div class="contador">
+
+        <h2>Visitante</h2>
+
+
+        <div id="visitas">
+            {{ total_visitas }}
+        </div>
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // Consultar el programa en Flask
+        
+        fetch("/contador")
+            .then(response => response.json())
+            .then(data => {
+
+                // Muestra el numero de visitas
+                document.getElementById("visitas").textContent =
+                    data.visitas;
+
+            })
+            .catch(error => {
+
+                console.error(
+                    "Error al obtener el contador:",
+                    error
+                );
+
+            });
+
+    </script>
+
+<!-- FUNCIONES PARA MOSTRAR LA INFORMACIÓN -->
+<script>
+    function mostrarInfo(tipo) {
+
+        const titulo = document.getElementById("titulo-info");
+        const texto = document.getElementById("texto-info");
+        const cuadro = document.getElementById("cuadro-info");
+
+        if (!titulo || !texto || !cuadro) {
+            console.error("No se encontraron los elementos del cuadro informativo.");
+            return;
+        }
+
+        if (tipo === "ambientes") {
+            titulo.textContent = "Ambientes Saludables";
+
+            texto.textContent =
+                "Los ambientes saludables favorecen la convivencia, el respeto y el bienestar. Contar con apoyo familiar, amistades positivas y actividades escolares puede ayudar a prevenir el consumo de drogas.";
+        }
+
+        else if (tipo === "efectos") {
+            titulo.textContent = "Conoce los Efectos";
+
+            texto.textContent =
+                "Las drogas pueden afectar el cerebro, las emociones, la memoria y la capacidad para tomar decisiones. Sus efectos dependen de la sustancia, la cantidad y las características de cada persona.";
+        }
+
+        else if (tipo === "concientizacion") {
+            titulo.textContent = "Concientización";
+
+            texto.textContent =
+                "Conocer los riesgos del consumo de drogas permite tomar decisiones informadas. Buscar información confiable y hablar con personas de confianza ayuda a reconocer situaciones de riesgo.";
+        }
+
+        else if (tipo === "prevencion") {
+            titulo.textContent = "Estrategias de Cuidado";
+
+            texto.textContent =
+                "Para cuidar tu bienestar, puedes practicar actividades que disfrutes, establecer metas, fortalecer tus relaciones positivas y pedir ayuda a una persona adulta de confianza si enfrentas presión para consumir sustancias.";
+        }
+
+        cuadro.style.display = "flex";
+    }
+
+    function cerrarCuadro() {
+        document.getElementById("cuadro-info").style.display = "none";
+    }
+
+    // Cerrar el cuadro al hacer clic fuera del contenido.
+    document.getElementById("cuadro-info").addEventListener("click", function(event) {
+        if (event.target === this) {
+            cerrarCuadro();
+        }
+    });
+
+    // Cerrar el cuadro al presionar Escape.
+    document.addEventListener("keydown", function(event) {
+        if (event.key === "Escape") {
+            cerrarCuadro();
+        }
+    })
+</script>
+
+<footer>
+    <p> &COPY;2026 Elige tu camino.</p>
+</footer>
+
+</body>
+</html>

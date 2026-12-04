@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PREVENCIÓN DEL CONSUMO DEL CONSUMO DE DROGAS</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav class="barra">
+        <button class="menu">☰</button>
+        <a href="/">⌂</a>
+        <a href="/informacion">Información</a>
+        <a href="/prevencion">Prevención</a>
+        <a href="/ayuda">Ayuda</a>
+    </nav>
+
+
+    <section class="titulos">
+        <h1>¿COMO PREVENIR EL CONSUMO DE DROGAS?</h1>
+    </section>
+
+
+    <div class="prevencion-contenido">
+
+        <section class="recuadro">
+            <h2>¡Prevenir también es cuidarte!</h2>
+
+            <p>
+                Evitar el consumo de drogas comienza con tomar buenas decisiones y conocer sus riesgos.
+                Rodéate de personas que te apoyen, aprende a decir “no” ante la presión de otros y busca
+                actividades que te hagan sentir bien, como practicar algún deporte, escuchar música,
+                hacer arte o pasar tiempo con quienes quieres.
+
+                <br><br>
+
+                Recuerda: pedir ayuda no es una señal de debilidad. Hablar con tu familia, amigos,
+                maestros o un profesional puede ayudarte cuando estés pasando por una situación difícil.
+
+                <br><br>
+
+                Tu futuro tiene muchas posibilidades. ¡Cuídalo desde hoy!
+            </p>
+        </section>
+
+
+        <div class="videos">
+
+            <!-- VIDEO 1 -->
+            <section class="video">
+                <h2>Videos educativos sobre la prevención</h2>
+
+                <video class="video1" controls preload="auto" playsinline>
+                    <source src="{{ url_for('static', filename='videos/pato.mp4') }}" type="video/mp4">
+                    Tu navegador no puede reproducir este video.
+                </video>
+            </section>
+
+
+            <!-- VIDEO 2 -->
+            <section class="video">
+
+                <video class="video2" controls preload="auto" playsinline>
+                    <source src="{{ url_for('static', filename='videos/evita.mp4') }}" type="video/mp4">
+                    Tu navegador no puede reproducir este video.
+                </video>
+
+            </section>
+            
+        </div>
+    </div>
+
+<div class="video3">
+            <!-- VIDEO 3 -->
+            <section class="video3">
+
+                <video class="video3" controls preload="auto" playsinline>
+                    <source src="{{ url_for('static', filename='videos/flor.mp4') }}" type="video/mp4">
+                    Tu navegador no puede reproducir este video.
+                </video>
+            </section>
+             </div>
+    </div>
+
+
+    <section class="recuadro riesgos">
+
+        <h2>Conoce los riesgos</h2>
+
+        <h2>¿Sabías que las drogas pueden afectar mucho más que tu cuerpo?</h2>
+
+        <p>
+            El consumo de drogas puede provocar problemas físicos, emocionales, familiares y escolares.
+            Algunas sustancias pueden generar dependencia y afectar la manera en que una persona piensa,
+            siente y toma decisiones.
+
+            <br><br>
+
+            En tu cuerpo: pueden causar daños en el cerebro, corazón, pulmones y otros órganos.
+
+            <br>
+
+            En tus emociones: pueden relacionarse con cambios de ánimo, ansiedad, irritabilidad y
+            dificultades para manejar las emociones.
+
+            <br>
+
+            En tu vida diaria: pueden afectar el rendimiento escolar, las relaciones con familiares
+            y amigos y la capacidad para cumplir responsabilidades.
+            <br>
+            El riesgo aumenta cuando el consumo comienza a edades tempranas.
+            <br>
+            Informarte es el primer paso para tomar decisiones que protejan tu salud y tu futuro.
+        </p>
+
+    </section>
+
+
+    <section class="titulos">
+
+        <h2>
+            “Prevenir no es tener miedo. Es tener información, tomar decisiones y saber que pedir ayuda está bien.”
+        </h2>
+
+    </section>
+
+
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/prevencion'">Prevención</button>
+        <button onclick="location.href='/ayuda'">Ayuda</button>
+    </nav>
+
+
+    <footer>
+        <p>&COPY;Elige tu camino 2026.</p>
+    </footer>
+
+</body>
+</html>
